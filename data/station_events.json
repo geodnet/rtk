@@ -1,5 +1,1535 @@
 [
   {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****D80F1",
+    "stationId": 930,
+    "lat": 42.9,
+    "lng": 22.864,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****A9949",
+    "stationId": 1002,
+    "lat": -7.797,
+    "lng": 108.234,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****18D31",
+    "stationId": 1605,
+    "lat": 12.21,
+    "lng": 75.902,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****CBC11",
+    "stationId": 4062,
+    "lat": 39.994,
+    "lng": -8.374,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****F3D31",
+    "stationId": 3514,
+    "lat": 8.247,
+    "lng": -80.969,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****6AB14",
+    "stationId": 620,
+    "lat": -13.058,
+    "lng": -55.933,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****66611",
+    "stationId": 1904,
+    "lat": 39.519,
+    "lng": -91.928,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****CA3B1",
+    "stationId": 3929,
+    "lat": 39.82,
+    "lng": 33.255,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****BF9E5",
+    "stationId": 2936,
+    "lat": 48.708,
+    "lng": 3.203,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "BRIN",
+    "stationId": 63,
+    "lat": -28.125,
+    "lng": 151.17,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "LARR",
+    "stationId": 543,
+    "lat": -15.573,
+    "lng": 133.213,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****07039",
+    "stationId": 661,
+    "lat": 51.398,
+    "lng": 3.868,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****06B55",
+    "stationId": 1735,
+    "lat": -26.352,
+    "lng": 27.334,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****31786",
+    "stationId": 2017,
+    "lat": 10.042,
+    "lng": -67.486,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "YUNT",
+    "stationId": 424,
+    "lat": -32.565,
+    "lng": 139.598,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "DODA",
+    "stationId": 563,
+    "lat": -13.835,
+    "lng": 131.187,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "RKLD",
+    "stationId": 553,
+    "lat": -19.968,
+    "lng": 137.835,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "TOPL",
+    "stationId": 62,
+    "lat": -10.171,
+    "lng": -48.331,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****EE4B9",
+    "stationId": 677,
+    "lat": 46.521,
+    "lng": 15.702,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****CB041",
+    "stationId": 678,
+    "lat": 9.661,
+    "lng": 76.529,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****C6DCE",
+    "stationId": 3535,
+    "lat": 2.033,
+    "lng": 45.343,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****20CED",
+    "stationId": 1783,
+    "lat": 42.587,
+    "lng": -83.059,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****1996D",
+    "stationId": 3467,
+    "lat": 43.854,
+    "lng": 25.965,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****74779",
+    "stationId": 2089,
+    "lat": -28.629,
+    "lng": 21.08,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****6E718",
+    "stationId": 2595,
+    "lat": 38.658,
+    "lng": -9.043,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****81779",
+    "stationId": 3179,
+    "lat": 42.231,
+    "lng": -97.031,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "GWAB",
+    "stationId": 455,
+    "lat": -30.606,
+    "lng": 148.971,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "KUNU",
+    "stationId": 545,
+    "lat": -15.677,
+    "lng": 128.763,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****79EE9",
+    "stationId": 89,
+    "lat": 33.785,
+    "lng": -118.276,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****77B1D",
+    "stationId": 1677,
+    "lat": 21.691,
+    "lng": 87.583,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****217AD",
+    "stationId": 2207,
+    "lat": 13.009,
+    "lng": 77.758,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****1B471",
+    "stationId": 2310,
+    "lat": 41.188,
+    "lng": 1.409,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****11725",
+    "stationId": 2473,
+    "lat": 40.628,
+    "lng": 29.311,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****C89D9",
+    "stationId": 2715,
+    "lat": 23.264,
+    "lng": 87.871,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****2A3B1",
+    "stationId": 1450,
+    "lat": 12.99,
+    "lng": 80.217,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****DFFB5",
+    "stationId": 1242,
+    "lat": -7.676,
+    "lng": 112.651,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****FBD75",
+    "stationId": 1320,
+    "lat": -6.718,
+    "lng": 111.487,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****2A595",
+    "stationId": 1408,
+    "lat": 28.407,
+    "lng": 70.305,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****FEFB1",
+    "stationId": 2456,
+    "lat": 38.026,
+    "lng": 32.68,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****CF339",
+    "stationId": 1268,
+    "lat": 24.159,
+    "lng": 86.332,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****DF6DD",
+    "stationId": 3802,
+    "lat": 8.378,
+    "lng": -82.847,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****D7B45",
+    "stationId": 3060,
+    "lat": 20.054,
+    "lng": 74.203,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****208B9",
+    "stationId": 3975,
+    "lat": 35.599,
+    "lng": -84.464,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****EBA66",
+    "stationId": 1482,
+    "lat": 52.413,
+    "lng": 16.9,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****22182",
+    "stationId": 1386,
+    "lat": 40.358,
+    "lng": -0.066,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****C8E0E",
+    "stationId": 1220,
+    "lat": 53.382,
+    "lng": 7.19,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****09A14",
+    "stationId": 2350,
+    "lat": 3.082,
+    "lng": 101.536,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****4A135",
+    "stationId": 3038,
+    "lat": 6.038,
+    "lng": -75.913,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****81BA1",
+    "stationId": 753,
+    "lat": 53.515,
+    "lng": 10.235,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "MTCV",
+    "stationId": 562,
+    "lat": -25.946,
+    "lng": 133.207,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "LCL2",
+    "stationId": 664,
+    "lat": -37.628,
+    "lng": 146.622,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****06D89",
+    "stationId": 689,
+    "lat": 38.444,
+    "lng": 32.808,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****37CE1",
+    "stationId": 124,
+    "lat": -33.885,
+    "lng": 151.196,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****5CA51",
+    "stationId": 623,
+    "lat": 9.092,
+    "lng": -79.36,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****A04F1",
+    "stationId": 1123,
+    "lat": 24.252,
+    "lng": 72.203,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****9FC89",
+    "stationId": 1420,
+    "lat": 34.111,
+    "lng": -117.373,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****11325",
+    "stationId": 2511,
+    "lat": 47.591,
+    "lng": 27.159,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****206B1",
+    "stationId": 3335,
+    "lat": 49.445,
+    "lng": 8.514,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****1F361",
+    "stationId": 2647,
+    "lat": 36.478,
+    "lng": 29.275,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****29CA5",
+    "stationId": 83,
+    "lat": -12.171,
+    "lng": -77.019,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****66005",
+    "stationId": 3949,
+    "lat": 13.281,
+    "lng": 77.476,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****64FE5",
+    "stationId": 2771,
+    "lat": 39.65,
+    "lng": -84.236,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****146A5",
+    "stationId": 2861,
+    "lat": 47.09,
+    "lng": 22.755,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****EC60D",
+    "stationId": 1172,
+    "lat": -7.891,
+    "lng": 111.122,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****E3199",
+    "stationId": 2632,
+    "lat": 55.418,
+    "lng": 25.434,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****E05A1",
+    "stationId": 3605,
+    "lat": 40.131,
+    "lng": 32.422,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****CAC29",
+    "stationId": 3880,
+    "lat": 28.295,
+    "lng": 76.747,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****CC0E1",
+    "stationId": 2388,
+    "lat": 11.264,
+    "lng": 78.514,
+    "fromStatus": "ONLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****E1555",
+    "stationId": 1428,
+    "lat": -1.216,
+    "lng": 36.661,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****B2339",
+    "stationId": 3893,
+    "lat": 37.469,
+    "lng": 34.079,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****93139",
+    "stationId": 2970,
+    "lat": 17.196,
+    "lng": 74.561,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****BBBC5",
+    "stationId": 330,
+    "lat": 40.397,
+    "lng": 28.285,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****3D6DC",
+    "stationId": 3231,
+    "lat": 52.351,
+    "lng": 5.622,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****2A8B4",
+    "stationId": 1351,
+    "lat": 54.859,
+    "lng": 23.859,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****EB81D",
+    "stationId": 2266,
+    "lat": 42.85,
+    "lng": -73.757,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****DAF8D",
+    "stationId": 3367,
+    "lat": 11.626,
+    "lng": 78.475,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****D1CFD",
+    "stationId": 128,
+    "lat": 28.661,
+    "lng": 77.193,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****D0E74",
+    "stationId": 989,
+    "lat": 32.366,
+    "lng": -93.822,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****A0EBD",
+    "stationId": 3897,
+    "lat": 11.132,
+    "lng": 77.949,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****CA439",
+    "stationId": 3956,
+    "lat": 37.028,
+    "lng": -93.841,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****730BD",
+    "stationId": 223,
+    "lat": -29.165,
+    "lng": -54.853,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****CA275",
+    "stationId": 231,
+    "lat": -21.716,
+    "lng": -52.426,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****D1959",
+    "stationId": 163,
+    "lat": 35.412,
+    "lng": -82.37,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_ONLINE",
+    "name": "****10A2D",
+    "stationId": 2474,
+    "lat": 51.249,
+    "lng": 13.14,
+    "fromStatus": "ACTIVE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****F8B1D",
+    "stationId": 1345,
+    "lat": 27.804,
+    "lng": -98.408,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****1FA15",
+    "stationId": 293,
+    "lat": -16.506,
+    "lng": -46.496,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****1EC3E",
+    "stationId": 616,
+    "lat": 48.037,
+    "lng": 13.501,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_ONLINE",
+    "name": "****C6DC0",
+    "stationId": 1894,
+    "lat": 47.023,
+    "lng": 8.66,
+    "fromStatus": "ACTIVE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****EAA9E",
+    "stationId": 763,
+    "lat": -18.085,
+    "lng": -39.549,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****E23D8",
+    "stationId": 2964,
+    "lat": 40.246,
+    "lng": -103.619,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****BC0A1",
+    "stationId": 375,
+    "lat": -10.847,
+    "lng": -62.788,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****0A96E",
+    "stationId": 2630,
+    "lat": 29.295,
+    "lng": 47.894,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****B0841",
+    "stationId": 2612,
+    "lat": 17.452,
+    "lng": 74.55,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****81011",
+    "stationId": 3375,
+    "lat": 54.001,
+    "lng": -6.512,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****C787D",
+    "stationId": 1559,
+    "lat": 35.872,
+    "lng": 126.959,
+    "fromStatus": "ONLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****6E7FC",
+    "stationId": 2373,
+    "lat": 52.07,
+    "lng": 1.178,
+    "fromStatus": "ONLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****6A3CE",
+    "stationId": 675,
+    "lat": -21.766,
+    "lng": -43.431,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****C8A21",
+    "stationId": 2828,
+    "lat": 35.769,
+    "lng": 126.979,
+    "fromStatus": "ONLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****6E7E6",
+    "stationId": 706,
+    "lat": -26.181,
+    "lng": -50.688,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****6FCC1",
+    "stationId": 1377,
+    "lat": 51.336,
+    "lng": 4.36,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****C4039",
+    "stationId": 1995,
+    "lat": -25.493,
+    "lng": 27.184,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****BEA59",
+    "stationId": 346,
+    "lat": 22.975,
+    "lng": 90.782,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****B6E22",
+    "stationId": 1113,
+    "lat": 37.778,
+    "lng": -3.792,
+    "fromStatus": "ONLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****6E5A0",
+    "stationId": 807,
+    "lat": -29.165,
+    "lng": -54.853,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****BBB40",
+    "stationId": 4048,
+    "lat": -29.165,
+    "lng": -54.853,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****15AF6",
+    "stationId": 3097,
+    "lat": 25.026,
+    "lng": 55.211,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****8FE39",
+    "stationId": 2216,
+    "lat": 41.774,
+    "lng": -80.469,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_ONLINE",
+    "name": "****80455",
+    "stationId": 2255,
+    "lat": 46.678,
+    "lng": -75.408,
+    "fromStatus": "ACTIVE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****80A81",
+    "stationId": 2001,
+    "lat": 38.685,
+    "lng": -121.211,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****66C39",
+    "stationId": 2955,
+    "lat": 25.052,
+    "lng": 55.212,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****0C409",
+    "stationId": 2913,
+    "lat": 41.431,
+    "lng": 28.051,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****4B371",
+    "stationId": 391,
+    "lat": 43.736,
+    "lng": 25.26,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_ONLINE",
+    "name": "****52CD1",
+    "stationId": 394,
+    "lat": 48.955,
+    "lng": 9.119,
+    "fromStatus": "ACTIVE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****C7C4D",
+    "stationId": 360,
+    "lat": 51.706,
+    "lng": 8.368,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "TLWD",
+    "stationId": 522,
+    "lat": -28.488,
+    "lng": 149.468,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "GDAM",
+    "stationId": 857,
+    "lat": -31.065,
+    "lng": 135.774,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****60485",
+    "stationId": 562,
+    "lat": 37.4,
+    "lng": -121.986,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "GVNR",
+    "stationId": 1553,
+    "lat": -21.975,
+    "lng": 148.011,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "TCBY",
+    "stationId": 859,
+    "lat": -25.919,
+    "lng": 153.003,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "SEYG",
+    "stationId": 140,
+    "lat": -4.679,
+    "lng": 55.531,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "KOUG",
+    "stationId": 1967,
+    "lat": 5.098,
+    "lng": -52.64,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "PYGR",
+    "stationId": 1116,
+    "lat": -46.166,
+    "lng": 166.681,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "G014",
+    "stationId": 15,
+    "lat": -1.4,
+    "lng": 36.744,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "G010",
+    "stationId": 2,
+    "lat": -17.763,
+    "lng": -149.509,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****0C6BD",
+    "stationId": 343,
+    "lat": 40.369,
+    "lng": -111.93,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****A6D39",
+    "stationId": 3071,
+    "lat": 39.017,
+    "lng": 1.593,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****EB705",
+    "stationId": 662,
+    "lat": 57.318,
+    "lng": 15.584,
+    "fromStatus": "ONLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_ONLINE",
+    "name": "****ED44D",
+    "stationId": 381,
+    "lat": 32.996,
+    "lng": -96.986,
+    "fromStatus": "ACTIVE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****B4615",
+    "stationId": 531,
+    "lat": 19.419,
+    "lng": -98.904,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_ONLINE",
+    "name": "****06D61",
+    "stationId": 573,
+    "lat": 37.583,
+    "lng": -122.471,
+    "fromStatus": "ACTIVE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****0BA9D",
+    "stationId": 3093,
+    "lat": 8.957,
+    "lng": 77.987,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****0ACED",
+    "stationId": 751,
+    "lat": 50.276,
+    "lng": 19.063,
+    "fromStatus": "ONLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****DB1C1",
+    "stationId": 801,
+    "lat": 35.86,
+    "lng": 14.492,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****0EPL1",
+    "stationId": 925,
+    "lat": 51.998,
+    "lng": 3.275,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_ONLINE",
+    "name": "****DB155",
+    "stationId": 3605,
+    "lat": 4.21,
+    "lng": 100.613,
+    "fromStatus": "ACTIVE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****0B64D",
+    "stationId": 1288,
+    "lat": 35.08,
+    "lng": 35.918,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****0081D",
+    "stationId": 1401,
+    "lat": 47.219,
+    "lng": 26.371,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_ONLINE",
+    "name": "****1C2D9",
+    "stationId": 887,
+    "lat": -6.521,
+    "lng": 107.432,
+    "fromStatus": "ACTIVE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****196E5",
+    "stationId": 1153,
+    "lat": 38.701,
+    "lng": -9.35,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****1B509",
+    "stationId": 1309,
+    "lat": 42.54,
+    "lng": -83.311,
+    "fromStatus": "ONLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****33FC9",
+    "stationId": 3291,
+    "lat": 42.125,
+    "lng": 20.63,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****65FC1",
+    "stationId": 3346,
+    "lat": 55.157,
+    "lng": 26.582,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****112D5",
+    "stationId": 844,
+    "lat": -5.895,
+    "lng": 106.075,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****1CE45",
+    "stationId": 3614,
+    "lat": 6.435,
+    "lng": 4.015,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****2A749",
+    "stationId": 3830,
+    "lat": 45.428,
+    "lng": 23.382,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****E3285",
+    "stationId": 3866,
+    "lat": 8.504,
+    "lng": -77.973,
+    "fromStatus": "ONLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****18B19",
+    "stationId": 3048,
+    "lat": 38.946,
+    "lng": -8.154,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ONLINE_TO_OFFLINE",
+    "name": "****E38C5",
+    "stationId": 1142,
+    "lat": -7.876,
+    "lng": 110.582,
+    "fromStatus": "ONLINE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "OFFLINE_TO_ONLINE",
+    "name": "****DEA09",
+    "stationId": 1308,
+    "lat": -7.334,
+    "lng": 111.916,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ONLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****740B9",
+    "stationId": 170,
+    "lat": -23.504,
+    "lng": -47.55,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "ACTIVE_TO_OFFLINE",
+    "name": "****C2095",
+    "stationId": 2337,
+    "lat": 43.366,
+    "lng": -112.094,
+    "fromStatus": "ACTIVE",
+    "toStatus": "OFFLINE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****9AC4D",
+    "stationId": 960,
+    "lat": -9.532,
+    "lng": -77.521,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
+    "timestamp": 1796410064046,
+    "type": "TO_ACTIVE",
+    "name": "****C91ED",
+    "stationId": 985,
+    "lat": -21.343,
+    "lng": -56.489,
+    "fromStatus": "OFFLINE",
+    "toStatus": "ACTIVE"
+  },
+  {
     "timestamp": 1796407627806,
     "type": "OFFLINE_TO_ONLINE",
     "name": "****18D31",
@@ -198466,1536 +199996,6 @@
     "stationId": 2358,
     "lat": 13.272,
     "lng": 100.959,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****64C89",
-    "stationId": 1855,
-    "lat": 57.496,
-    "lng": -4.113,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****182CD",
-    "stationId": 145,
-    "lat": -20.302,
-    "lng": -50.243,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****20615",
-    "stationId": 832,
-    "lat": -6.427,
-    "lng": 106.147,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****1996D",
-    "stationId": 3467,
-    "lat": 43.854,
-    "lng": 25.965,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****66009",
-    "stationId": 891,
-    "lat": -6.707,
-    "lng": 107.365,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****1C929",
-    "stationId": 76,
-    "lat": -22.567,
-    "lng": -47.418,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****EF88D",
-    "stationId": 2244,
-    "lat": 39.724,
-    "lng": 35.339,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****DA0F9",
-    "stationId": 3127,
-    "lat": 9.736,
-    "lng": 118.757,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****CCFF5",
-    "stationId": 164,
-    "lat": -27.257,
-    "lng": -49.933,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****CAA49",
-    "stationId": 2,
-    "lat": 59.447,
-    "lng": 24.859,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****DA511",
-    "stationId": 773,
-    "lat": 10.791,
-    "lng": 79.797,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****00BC9",
-    "stationId": 115,
-    "lat": -25.436,
-    "lng": -56.787,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****DA9D1",
-    "stationId": 1034,
-    "lat": 39.478,
-    "lng": 32.851,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****64EF5",
-    "stationId": 2117,
-    "lat": 23.487,
-    "lng": 72.461,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****8740D",
-    "stationId": 4019,
-    "lat": 41.152,
-    "lng": 36.585,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****E20E5",
-    "stationId": 1791,
-    "lat": 36.098,
-    "lng": 33.027,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****231D4",
-    "stationId": 2988,
-    "lat": 52.361,
-    "lng": 5.182,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****CA5D1",
-    "stationId": 925,
-    "lat": 35.89,
-    "lng": 139.505,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****CA811",
-    "stationId": 1498,
-    "lat": -6.82,
-    "lng": 110.627,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****231A0",
-    "stationId": 3927,
-    "lat": 48.083,
-    "lng": 19.309,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****FFCB5",
-    "stationId": 3439,
-    "lat": 8.179,
-    "lng": -80.654,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****DA659",
-    "stationId": 3609,
-    "lat": 37.735,
-    "lng": 39.641,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****3D652",
-    "stationId": 579,
-    "lat": 36.079,
-    "lng": -94.216,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****40438",
-    "stationId": 2260,
-    "lat": 42.079,
-    "lng": -84.492,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****71FC1",
-    "stationId": 1859,
-    "lat": 40.441,
-    "lng": -3.716,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****22246",
-    "stationId": 1585,
-    "lat": 39.164,
-    "lng": -84.617,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****336BA",
-    "stationId": 570,
-    "lat": 35.502,
-    "lng": 23.957,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****902A5",
-    "stationId": 2073,
-    "lat": 41.06,
-    "lng": -5.476,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****70D69",
-    "stationId": 311,
-    "lat": 30.708,
-    "lng": -88.646,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****21FC5",
-    "stationId": 1654,
-    "lat": -8.38,
-    "lng": 116.117,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****D2EEC",
-    "stationId": 1438,
-    "lat": 37.511,
-    "lng": -77.499,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****156F9",
-    "stationId": 1689,
-    "lat": -8.558,
-    "lng": 115.123,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****71041",
-    "stationId": 3933,
-    "lat": 36.185,
-    "lng": 32.45,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****D2F68",
-    "stationId": 1314,
-    "lat": 41.97,
-    "lng": -88.725,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****0C7D9",
-    "stationId": 1245,
-    "lat": 44.582,
-    "lng": -86.151,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****DF086",
-    "stationId": 142,
-    "lat": 27.991,
-    "lng": -80.648,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****C5CF2",
-    "stationId": 62,
-    "lat": 46.944,
-    "lng": 7.406,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****D2EF2",
-    "stationId": 1457,
-    "lat": 37.172,
-    "lng": -107.766,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****72565",
-    "stationId": 203,
-    "lat": -22.564,
-    "lng": -55.684,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****B751D",
-    "stationId": 34,
-    "lat": 41.161,
-    "lng": 36.899,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****C1CB6",
-    "stationId": 2503,
-    "lat": 39.548,
-    "lng": -104.809,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****07591",
-    "stationId": 3143,
-    "lat": 37.738,
-    "lng": 39.633,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****B3585",
-    "stationId": 3749,
-    "lat": 41.023,
-    "lng": 24.664,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****C5D20",
-    "stationId": 1406,
-    "lat": 45.527,
-    "lng": -122.456,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****AF469",
-    "stationId": 668,
-    "lat": 19.116,
-    "lng": 74.745,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****5E419",
-    "stationId": 4062,
-    "lat": 37.432,
-    "lng": 28.068,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****D1ED2",
-    "stationId": 2389,
-    "lat": 33.772,
-    "lng": -118.187,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****679FD",
-    "stationId": 443,
-    "lat": 40.625,
-    "lng": 37.289,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****67BC5",
-    "stationId": 619,
-    "lat": 31.609,
-    "lng": -109.748,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****C4D72",
-    "stationId": 714,
-    "lat": 47.397,
-    "lng": 8.453,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****C7D6D",
-    "stationId": 3308,
-    "lat": 40.045,
-    "lng": 41.188,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****CCE3E",
-    "stationId": 3244,
-    "lat": 45.89,
-    "lng": -73.88,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****D62CD",
-    "stationId": 2162,
-    "lat": 39.488,
-    "lng": -122.128,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****20C60",
-    "stationId": 4076,
-    "lat": 32.789,
-    "lng": -97.626,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****C82ED",
-    "stationId": 1793,
-    "lat": -3.461,
-    "lng": 104.185,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****3E298",
-    "stationId": 1995,
-    "lat": 44.535,
-    "lng": 26.053,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****CCDDE",
-    "stationId": 3507,
-    "lat": 40.009,
-    "lng": -74.23,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****7E55D",
-    "stationId": 1583,
-    "lat": 28.961,
-    "lng": 76.775,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****CEE62",
-    "stationId": 2903,
-    "lat": 40.106,
-    "lng": -74.15,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****22C6E",
-    "stationId": 1765,
-    "lat": 33.929,
-    "lng": -117.186,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****0A9C0",
-    "stationId": 3832,
-    "lat": 34.732,
-    "lng": -82.227,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****7B799",
-    "stationId": 1019,
-    "lat": 37.707,
-    "lng": 39.274,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****E2701",
-    "stationId": 62,
-    "lat": 50.351,
-    "lng": 6.979,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****0AA30",
-    "stationId": 702,
-    "lat": 22.88,
-    "lng": 87.783,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****0B9BA",
-    "stationId": 795,
-    "lat": 44.229,
-    "lng": -79.448,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****1FCC8",
-    "stationId": 2828,
-    "lat": 35.531,
-    "lng": 45.471,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****7E17D",
-    "stationId": 555,
-    "lat": 38.358,
-    "lng": 29.035,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****C8051",
-    "stationId": 2321,
-    "lat": 39.935,
-    "lng": 39.616,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****BD81D",
-    "stationId": 1921,
-    "lat": 40.061,
-    "lng": 38.608,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****21BA6",
-    "stationId": 384,
-    "lat": 49.038,
-    "lng": 9.311,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****9FBC5",
-    "stationId": 1363,
-    "lat": 16.466,
-    "lng": 74.662,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****099CC",
-    "stationId": 3712,
-    "lat": 50.099,
-    "lng": 14.718,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****6E818",
-    "stationId": 2951,
-    "lat": 40.267,
-    "lng": -96.776,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****0EC10",
-    "stationId": 1066,
-    "lat": 54.317,
-    "lng": 23.224,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****C2249",
-    "stationId": 3932,
-    "lat": 38.348,
-    "lng": -97.058,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****C762D",
-    "stationId": 446,
-    "lat": 43.298,
-    "lng": -2.887,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****6E706",
-    "stationId": 1,
-    "lat": 50.139,
-    "lng": 14.61,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****699F2",
-    "stationId": 697,
-    "lat": -24.708,
-    "lng": -53.773,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****6E8D8",
-    "stationId": 756,
-    "lat": -17.389,
-    "lng": -52.326,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****09A32",
-    "stationId": 1700,
-    "lat": 42.036,
-    "lng": -87.805,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****C84D1",
-    "stationId": 2509,
-    "lat": 39.542,
-    "lng": -122.121,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****CBD89",
-    "stationId": 1202,
-    "lat": 49.165,
-    "lng": 20.274,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****C4DB1",
-    "stationId": 3021,
-    "lat": 17.65,
-    "lng": 83.163,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****C4779",
-    "stationId": 831,
-    "lat": -24.464,
-    "lng": -55.685,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****B14A2",
-    "stationId": 2502,
-    "lat": 42.428,
-    "lng": -71.029,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****CADE0",
-    "stationId": 850,
-    "lat": -23.414,
-    "lng": -45.025,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****6E582",
-    "stationId": 851,
-    "lat": -22.485,
-    "lng": -55.739,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****BFC6C",
-    "stationId": 3880,
-    "lat": 24.981,
-    "lng": 121.262,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****CB9A5",
-    "stationId": 2027,
-    "lat": -20.203,
-    "lng": 57.784,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****70238",
-    "stationId": 546,
-    "lat": 39.953,
-    "lng": -74.183,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****81779",
-    "stationId": 3179,
-    "lat": 42.231,
-    "lng": -97.031,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****67499",
-    "stationId": 1227,
-    "lat": 36.852,
-    "lng": 30.452,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****29F42",
-    "stationId": 1800,
-    "lat": 38.779,
-    "lng": -76.555,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****0B3A9",
-    "stationId": 2095,
-    "lat": 56.079,
-    "lng": -3.872,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "FNTS",
-    "stationId": 512,
-    "lat": -20.8,
-    "lng": 139.997,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "MAW1",
-    "stationId": 157,
-    "lat": -67.605,
-    "lng": 62.871,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "DAV1",
-    "stationId": 158,
-    "lat": -68.577,
-    "lng": 77.973,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "PLEA",
-    "stationId": 406,
-    "lat": -34.746,
-    "lng": 139.066,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "STHG",
-    "stationId": 498,
-    "lat": -24.35,
-    "lng": 143.285,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "CAS1",
-    "stationId": 156,
-    "lat": -66.283,
-    "lng": 110.52,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****972B9",
-    "stationId": 124,
-    "lat": 40.626,
-    "lng": 22.112,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****67395",
-    "stationId": 640,
-    "lat": 47.121,
-    "lng": 27.554,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "DEAG",
-    "stationId": 793,
-    "lat": -27.328,
-    "lng": 153.048,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "PKVL",
-    "stationId": 632,
-    "lat": -37.8,
-    "lng": 144.961,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "WPND",
-    "stationId": 732,
-    "lat": -38.196,
-    "lng": 144.3,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "WBOL",
-    "stationId": 744,
-    "lat": -38.379,
-    "lng": 142.482,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "BOLC",
-    "stationId": 654,
-    "lat": -37.712,
-    "lng": 142.841,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "WEND",
-    "stationId": 633,
-    "lat": -37.538,
-    "lng": 143.83,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "COTA",
-    "stationId": 629,
-    "lat": -37.556,
-    "lng": 149.757,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "LETH",
-    "stationId": 735,
-    "lat": -37.911,
-    "lng": 144.093,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "5CPR",
-    "stationId": 774,
-    "lat": -32.917,
-    "lng": 134.729,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "MIDG",
-    "stationId": 413,
-    "lat": -20.644,
-    "lng": 148.712,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "TATU",
-    "stationId": 699,
-    "lat": -36.44,
-    "lng": 145.27,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "EPSM",
-    "stationId": 690,
-    "lat": -36.718,
-    "lng": 144.315,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "SWNH",
-    "stationId": 643,
-    "lat": -35.343,
-    "lng": 143.56,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "SCTB",
-    "stationId": 144,
-    "lat": -77.849,
-    "lng": 166.758,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "5MAM",
-    "stationId": 783,
-    "lat": -35.161,
-    "lng": 140.178,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "ECHU",
-    "stationId": 639,
-    "lat": -36.14,
-    "lng": 144.754,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "NKLG",
-    "stationId": 846,
-    "lat": 0.354,
-    "lng": 9.672,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "KITG",
-    "stationId": 848,
-    "lat": 39.133,
-    "lng": 66.887,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "RGDG",
-    "stationId": 41,
-    "lat": -53.786,
-    "lng": -67.752,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "KRGG",
-    "stationId": 142,
-    "lat": -49.352,
-    "lng": 70.256,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "ENSH",
-    "stationId": 1554,
-    "lat": -23.478,
-    "lng": 148.52,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "NRMG",
-    "stationId": 146,
-    "lat": -22.228,
-    "lng": 166.485,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****7A71D",
-    "stationId": 1202,
-    "lat": 33.58,
-    "lng": -84.045,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "G013",
-    "stationId": 635,
-    "lat": 13.496,
-    "lng": 144.841,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****98265",
-    "stationId": 500,
-    "lat": 34.424,
-    "lng": -118.499,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****EE55D",
-    "stationId": 666,
-    "lat": 52.494,
-    "lng": 7.712,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****5F1E9",
-    "stationId": 693,
-    "lat": 54.627,
-    "lng": 9.372,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ONLINE_TO_OFFLINE",
-    "name": "****AEAF1",
-    "stationId": 573,
-    "lat": 53.493,
-    "lng": -0.772,
-    "fromStatus": "ONLINE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****FDF41",
-    "stationId": 721,
-    "lat": 30.66,
-    "lng": -88.112,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****9FF29",
-    "stationId": 796,
-    "lat": 44.78,
-    "lng": -91.451,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****7C24D",
-    "stationId": 1153,
-    "lat": 17.73,
-    "lng": 83.296,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****1CA9D",
-    "stationId": 1190,
-    "lat": 51.506,
-    "lng": 0.273,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****1CE0D",
-    "stationId": 3413,
-    "lat": 46.387,
-    "lng": 16.688,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_OFFLINE",
-    "name": "****0081D",
-    "stationId": 1401,
-    "lat": 47.219,
-    "lng": 26.371,
-    "fromStatus": "ACTIVE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****9FC8D",
-    "stationId": 1516,
-    "lat": 54.329,
-    "lng": 23.481,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ONLINE_TO_OFFLINE",
-    "name": "****DB0D5",
-    "stationId": 969,
-    "lat": 38.209,
-    "lng": -78.655,
-    "fromStatus": "ONLINE",
-    "toStatus": "OFFLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****9FCE1",
-    "stationId": 2318,
-    "lat": 47.412,
-    "lng": 8.044,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****1D005",
-    "stationId": 1662,
-    "lat": 54.926,
-    "lng": 23.882,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****A2349",
-    "stationId": 2418,
-    "lat": 41.457,
-    "lng": 41.656,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****9FC89",
-    "stationId": 1420,
-    "lat": 34.111,
-    "lng": -117.373,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****19981",
-    "stationId": 2426,
-    "lat": 45.858,
-    "lng": 25.818,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****11759",
-    "stationId": 1434,
-    "lat": 34.533,
-    "lng": -112.241,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "OFFLINE_TO_ONLINE",
-    "name": "****218CD",
-    "stationId": 1678,
-    "lat": 39.117,
-    "lng": -2.004,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****65111",
-    "stationId": 2630,
-    "lat": 54.964,
-    "lng": 24.576,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****20A1D",
-    "stationId": 1832,
-    "lat": 21.283,
-    "lng": -157.81,
-    "fromStatus": "ACTIVE",
-    "toStatus": "ONLINE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****20C11",
-    "stationId": 1903,
-    "lat": 38.903,
-    "lng": -0.07,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****66001",
-    "stationId": 3571,
-    "lat": 24.45,
-    "lng": 85.678,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****1C465",
-    "stationId": 3640,
-    "lat": 42.961,
-    "lng": 24.969,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****00A05",
-    "stationId": 2735,
-    "lat": 46.605,
-    "lng": -122.855,
-    "fromStatus": "OFFLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "TO_ACTIVE",
-    "name": "****18FE9",
-    "stationId": 3041,
-    "lat": 22.319,
-    "lng": 73.162,
-    "fromStatus": "ONLINE",
-    "toStatus": "ACTIVE"
-  },
-  {
-    "timestamp": 1796224020910,
-    "type": "ACTIVE_TO_ONLINE",
-    "name": "****E841D",
-    "stationId": 2963,
-    "lat": 39.021,
-    "lng": -0.648,
     "fromStatus": "ACTIVE",
     "toStatus": "ONLINE"
   }
